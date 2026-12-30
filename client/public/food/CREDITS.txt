@@ -1,0 +1,31 @@
+Food photo credits
+
+Every photo was modified: background removed, cropped and resized.
+The modified versions of CC BY-SA photos are shared under the same CC BY-SA 4.0 licence.
+
+Wikimedia Commons
+cheeseburger       Renee Comet, Public domain      https://commons.wikimedia.org/wiki/File:Cheeseburger.jpg
+chicken-burger     Kurt Kaiser, CC0                https://commons.wikimedia.org/wiki/File:Fried_chicken_burger_.jpg
+grilled-salmon     Maksym Kozlenko, CC BY-SA 4.0   https://commons.wikimedia.org/wiki/File:Grilled_salmon_and_chips.jpg
+fish-and-chips     Grendelkhan, CC BY-SA 4.0       https://commons.wikimedia.org/wiki/File:Fish_and_chips_plate_with_peas.jpg
+chicken-biryani    Subhrajyoti07, CC BY-SA 4.0     https://commons.wikimedia.org/wiki/File:A_home_made_plate_of_mutton_biryani_served_with_chicken_kassa_cooked_in_the_bengali_style.jpg
+Licence: https://creativecommons.org/licenses/by-sa/4.0/
+
+Unsplash License (https://unsplash.com/license)
+steak-frites       meat Adil                    https://unsplash.com/photos/d5EjL94rhZ0
+margherita-pizza   Aurelien Lemasson-Theobald   https://unsplash.com/photos/x00CzBt4Dfk
+gnocchi            Nathalie Klippert            https://unsplash.com/photos/c8anfbnfPRo
+carbonara          Chris Weiher                 https://unsplash.com/photos/8sdRfiPf4Qo
+tiramisu           Olga Petnyunene              https://unsplash.com/photos/n3GkbNzur3s
+chocolate-cake     yiseul han                   https://unsplash.com/photos/_K-yx6wIgt8
+hummus             Imad 786                     https://unsplash.com/photos/n5I4Ix008-0
+loaded-potatoes    Markus Winkler               https://unsplash.com/photos/eZjk5BLDiA0
+falafel-wrap       Brayden Prato                https://unsplash.com/photos/IRv8V9Hb8gI
+cola               Qasim Malick                 https://unsplash.com/photos/i597Mg_WSPw
+mint-lemonade      Iamninoslav                  https://unsplash.com/photos/NgN7e6ROip0
+lemonade           Laura Chouette               https://unsplash.com/photos/TecD-1MTMiE
+fries              Mitchell Luo                 https://unsplash.com/photos/ChXHveqrb28
+
+Sign-up page photos, Unsplash License (not modified except cropping on screen)
+staff-signup       Zoshua Colah   https://unsplash.com/photos/xWJ5bjvyrv4
+customer-signup    Zion C         https://unsplash.com/photos/cwuGQc5Rvkk

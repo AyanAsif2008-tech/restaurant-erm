@@ -1,0 +1,42 @@
+export const PERMISSIONS = {
+  'dashboard:read': 'View dashboard',
+  'pos:write': 'Take orders',
+  'payments:write': 'Collect payments',
+  'orders:read': 'View orders and invoices',
+  'orders:write': 'Cancel unpaid orders',
+  'orders:refund': 'Refund paid orders',
+  'tables:read': 'View tables',
+  'tables:write': 'Create and edit tables',
+  'reservations:write': 'Manage reservations, waiters and transfers',
+  'kitchen:read': 'View kitchen display',
+  'kitchen:write': 'Update kitchen status',
+  'menu:read': 'View menu',
+  'menu:write': 'Edit menu and recipes',
+  'inventory:read': 'View inventory',
+  'inventory:write': 'Change stock',
+  'suppliers:read': 'View suppliers and purchases',
+  'suppliers:write': 'Manage suppliers, purchase orders and receiving',
+  'suppliers:pay': 'Pay suppliers',
+  'customers:read': 'View customers',
+  'customers:write': 'Edit customers and feedback',
+  'staff:read': 'View staff',
+  'staff:write': 'Manage staff, attendance, shifts and leave',
+  'staff:salary': 'View and pay salaries',
+  'finance:read': 'View finances',
+  'finance:write': 'Record expenses',
+  'reports:read': 'View and export reports',
+  'settings:write': 'Change settings',
+  'users:manage': 'Manage user accounts and role permissions',
+};
+
+export const ROLES = {
+  super_admin: { name: 'Super Admin', permissions: ['*'] },
+  manager: { name: 'Restaurant Manager', permissions: Object.keys(PERMISSIONS).filter((p) => p !== 'users:manage') },
+  cashier: { name: 'Cashier', permissions: ['pos:write', 'payments:write', 'orders:read', 'orders:write', 'tables:read', 'reservations:write', 'menu:read', 'customers:read', 'customers:write'] },
+  waiter: { name: 'Waiter', permissions: ['pos:write', 'orders:read', 'tables:read', 'reservations:write', 'menu:read', 'customers:read', 'kitchen:read'] },
+  chef: { name: 'Chef / Kitchen Staff', permissions: ['kitchen:read', 'kitchen:write', 'menu:read', 'inventory:read'] },
+  inventory_manager: { name: 'Inventory Manager', permissions: ['inventory:read', 'inventory:write', 'suppliers:read', 'suppliers:write', 'menu:read', 'reports:read'] },
+  accountant: { name: 'Accountant', permissions: ['dashboard:read', 'finance:read', 'finance:write', 'reports:read', 'orders:read', 'suppliers:read', 'suppliers:pay', 'staff:read', 'staff:salary'] },
+};
+
+export const can = (permissions, needed) => permissions.includes('*') || permissions.includes(needed);
